@@ -1,0 +1,8 @@
+{
+  // Cloudflare settings for the Landman in the Loop site: a static site, no server code.
+  "name": "landmanintheloop",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}

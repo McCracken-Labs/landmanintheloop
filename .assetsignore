@@ -1,0 +1,10 @@
+# files that live in the repo but are not part of the website
+.git
+.gitignore
+.assetsignore
+.wrangler
+wrangler.jsonc
+*.docx
+*.doc
+~$*
+_to_delete
