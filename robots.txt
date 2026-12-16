@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://landmanintheloop.com/sitemap.xml

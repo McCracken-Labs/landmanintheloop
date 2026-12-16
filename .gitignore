@@ -1,0 +1,5 @@
+# drafts and working files stay off the live site
+*.docx
+*.doc
+~$*
+_to_delete/
